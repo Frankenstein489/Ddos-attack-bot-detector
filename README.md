@@ -3,7 +3,7 @@
 A research prototype that scores network flows in 5-second windows, combining a
 supervised classifier with a benign-only anomaly detector.
 
-> **Status:** evaluated on **synthetic traffic only**. It has not been validated on
+> **Status:** evaluated on **mainly synthetic traffic, plus a sampled FLNET2023 run**. It has not been validated on
 > CIC-IDS2017 or live networks, and the firewall is **simulated**.
 
 ## Architecture
@@ -159,3 +159,4 @@ Environment: Python 3.9.6, Darwin arm64. Timings depend on the machine.
 7. The API has no authentication. Keep it bound to localhost.
 8. Webhook calls are synchronous and failed calls are not retried.
 9. Load only model files you created: joblib files can execute code.
+10. Evaluated on FLNET2023 flow features: see https://github.com/Frankenstein489/flnet2023-hybrid-detector-eval.
