@@ -160,3 +160,4 @@ Environment: Python 3.9.6, Darwin arm64. Timings depend on the machine.
 8. Webhook calls are synchronous and failed calls are not retried.
 9. Load only model files you created: joblib files can execute code.
 10. Evaluated on FLNET2023 flow features: see https://github.com/Frankenstein489/flnet2023-hybrid-detector-eval.
+11. **Follow-up:** [occ-evasion](https://github.com/Frankenstein489/occ-evasion) tests how adversarial perturbations (FGSM/PGD) affect an autoencoder and an Isolation Forest.
